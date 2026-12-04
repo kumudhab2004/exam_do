@@ -1,2 +1,2 @@
 This is Kumudha Shree
-git push origin MAIN
+git push origin MASTER
